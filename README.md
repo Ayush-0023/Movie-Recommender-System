@@ -79,13 +79,27 @@ Movie-Recommender-System/
 ├── app.py
 ├── Movie Recommender System.ipynb
 ├── movies.pkl
-├── similarity.pkl
 ├── tmdb_5000_movies.csv
 ├── tmdb_5000_credits.csv
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
+
+---
+
+# ⚠️ Important Note
+
+The `similarity.pkl` file is not included in the repository because it exceeds GitHub's file size limit.
+
+To generate it, run the notebook:
+```Movie Recommender System.ipynb```
+
+This will generate:
+* `movies.pkl`
+* `similarity.pkl`
+
+required for running the Streamlit application.
 
 ---
 
@@ -116,13 +130,25 @@ git clone https://github.com/your-username/movie-recommender-system.git
 cd movie-recommender-system
 ```
 
-## 3. Install Dependencies
+## 3. Create Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+## 4. Activate Virtual Environment
+
+```bash
+source .venv/bin/activate
+```
+
+## 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 4. Run the Streamlit App
+## 6. Run the Streamlit App
 
 ```bash
 streamlit run app.py
@@ -162,13 +188,10 @@ screenshots/homepage.png
 
 # 🔮 Future Improvements
 
-* Add movie posters using TMDB API
+* Add movie posters
 * Add movie ratings and genres
-* Add search autocomplete
-* Add collaborative filtering
-* Hybrid recommendation system
 * Improve UI/UX design
-* Deploy using Docker/AWS
+* Deployment
 
 ---
 
