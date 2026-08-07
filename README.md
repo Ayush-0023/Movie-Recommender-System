@@ -4,16 +4,6 @@ A content-based Movie Recommender System built using Machine Learning and Natura
 
 ---
 
-# 🚀 Live Demo
-
-👉 Add your deployed Streamlit link here after deployment
-
-```text
-https://your-app-name.streamlit.app
-```
-
----
-
 # 📌 Features
 
 * Content-based movie recommendations
@@ -174,27 +164,6 @@ Batman Begins
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots of your application here after deployment.
-
-Example:
-
-```text
-screenshots/homepage.png
-```
-
----
-
-# 🔮 Future Improvements
-
-* Add movie posters
-* Add movie ratings and genres
-* Improve UI/UX design
-* Deployment
-
----
-
 # 👨‍💻 Author
 
-#### Ayush Anand
+#### Ayush
